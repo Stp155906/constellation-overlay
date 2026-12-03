@@ -1,348 +1,12 @@
 {
   "version": "overlay.v1",
-  "generated_at_utc": "2026-12-01T20:28:07.040916Z",
+  "generated_at_utc": "2026-12-03T01:38:53.500923Z",
   "items": [
-    {
-      "name": "Virgo",
-      "center": {
-        "latitude": -2.2802828800114225,
-        "longitude": -179.98341516904543
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 197.753,
-        "dec_deg": -2.28
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Bo\u00f6tes",
-      "center": {
-        "latitude": 27.946531577471653,
-        "longitude": -158.913004563693
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 218.824,
-        "dec_deg": 27.947
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Circinus",
-      "center": {
-        "latitude": -58.72184676715823,
-        "longitude": -150.86469275198323
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 226.872,
-        "dec_deg": -58.722
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Libra",
-      "center": {
-        "latitude": -16.156454823145573,
-        "longitude": -149.64001126115284
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 228.097,
-        "dec_deg": -16.156
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Ursa Minor",
-      "center": {
-        "latitude": 76.64394220009358,
-        "longitude": -149.14821944006405
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 228.588,
-        "dec_deg": 76.644
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Lupus",
-      "center": {
-        "latitude": -41.40789391391216,
-        "longitude": -146.32116698815298
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 231.415,
-        "dec_deg": -41.408
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Corona Borealis",
-      "center": {
-        "latitude": 32.06283223102342,
-        "longitude": -141.7366348606655
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 236.0,
-        "dec_deg": 32.063
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Triangulum Australe",
-      "center": {
-        "latitude": -64.14664707868641,
-        "longitude": -137.73663486066545
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 240.0,
-        "dec_deg": -64.147
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Apus",
-      "center": {
-        "latitude": -76.5841796062668,
-        "longitude": -136.3918290102598
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 241.345,
-        "dec_deg": -76.584
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Norma",
-      "center": {
-        "latitude": -52.06777445816242,
-        "longitude": -133.7366348606655
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 244.0,
-        "dec_deg": -52.068
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Serpens",
-      "center": {
-        "latitude": 6.2958310000092785,
-        "longitude": -129.73086965484163
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 248.006,
-        "dec_deg": 6.296
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Draco",
-      "center": {
-        "latitude": 70.8528544101679,
-        "longitude": -126.51553416136954
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 251.221,
-        "dec_deg": 70.853
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Scorpius",
-      "center": {
-        "latitude": -34.575618350214,
-        "longitude": -124.2710061282587
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 253.466,
-        "dec_deg": -34.576
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Ophiucus",
-      "center": {
-        "latitude": -6.461998583015874,
-        "longitude": -119.03308782929986
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 258.704,
-        "dec_deg": -6.462
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Hercules",
-      "center": {
-        "latitude": 31.565603286497865,
-        "longitude": -117.8917538604453
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 259.845,
-        "dec_deg": 31.566
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
-    {
-      "name": "Ara",
-      "center": {
-        "latitude": -55.16142525156105,
-        "longitude": -114.5076383705308
-      },
-      "radiusMeters": 600000.0,
-      "icrs": {
-        "ra_deg": 263.229,
-        "dec_deg": -55.161
-      },
-      "meta": {
-        "visibilityTonight": {
-          "visible": true,
-          "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
-          "zenith_sep_deg": 0.0,
-          "hours_local": []
-        }
-      }
-    },
     {
       "name": "Corona Australis",
       "center": {
         "latitude": -40.183741399627394,
-        "longitude": -97.73663486066545
+        "longitude": -176.62857489696052
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -353,7 +17,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -363,7 +27,7 @@
       "name": "Scutum",
       "center": {
         "latitude": -8.0,
-        "longitude": -97.73663486066545
+        "longitude": -176.62857489696052
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -374,7 +38,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -384,7 +48,7 @@
       "name": "Lyra",
       "center": {
         "latitude": 36.066475262469574,
-        "longitude": -93.73663486066545
+        "longitude": -172.62857489696052
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -395,7 +59,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -405,7 +69,7 @@
       "name": "Sagittarius",
       "center": {
         "latitude": -27.063089394805285,
-        "longitude": -90.6107510183437
+        "longitude": -169.50269105463883
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -416,7 +80,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -426,7 +90,7 @@
       "name": "Telescopium",
       "center": {
         "latitude": -52.33912781052116,
-        "longitude": -85.73663486066545
+        "longitude": -164.62857489696057
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -437,7 +101,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -446,8 +110,8 @@
     {
       "name": "Aquila",
       "center": {
-        "latitude": 2.9227174145353323,
-        "longitude": -82.44654558170652
+        "latitude": 2.922717414535332,
+        "longitude": -161.33848561800158
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -458,7 +122,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -468,7 +132,7 @@
       "name": "Pavo",
       "center": {
         "latitude": -68.40374312508712,
-        "longitude": -80.22017635353308
+        "longitude": -159.1121163898282
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -479,7 +143,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -489,7 +153,7 @@
       "name": "Vulpecula",
       "center": {
         "latitude": 24.419544549806655,
-        "longitude": -73.73663486066545
+        "longitude": -152.62857489696057
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -500,7 +164,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -510,7 +174,7 @@
       "name": "Cygnus",
       "center": {
         "latitude": 43.40938132705002,
-        "longitude": -69.23142392555201
+        "longitude": -148.12336396184708
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -521,7 +185,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -531,7 +195,7 @@
       "name": "Delphinus",
       "center": {
         "latitude": 13.363017802902018,
-        "longitude": -68.3747890224526
+        "longitude": -147.26672905874773
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -542,7 +206,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -552,7 +216,7 @@
       "name": "Microscopium",
       "center": {
         "latitude": -36.066475262469574,
-        "longitude": -61.73663486066545
+        "longitude": -140.62857489696057
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -563,7 +227,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -573,7 +237,7 @@
       "name": "Capricornus",
       "center": {
         "latitude": -20.22605193029682,
-        "longitude": -61.73663486066545
+        "longitude": -140.62857489696057
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -584,7 +248,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -594,7 +258,7 @@
       "name": "Equuleus",
       "center": {
         "latitude": 8.0,
-        "longitude": -57.73663486066545
+        "longitude": -136.62857489696057
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -605,7 +269,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -615,7 +279,7 @@
       "name": "Indus",
       "center": {
         "latitude": -60.7659030742713,
-        "longitude": -54.796654404447736
+        "longitude": -133.68859444074286
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -626,7 +290,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -636,7 +300,7 @@
       "name": "Octans",
       "center": {
         "latitude": -81.0289837998777,
-        "longitude": -54.306598814778624
+        "longitude": -133.1985388510737
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -647,7 +311,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -657,7 +321,7 @@
       "name": "Aquarius",
       "center": {
         "latitude": -10.760783663282659,
-        "longitude": -43.424317545941165
+        "longitude": -122.31625758223629
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -668,7 +332,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -678,7 +342,7 @@
       "name": "Pisces Austrinus",
       "center": {
         "latitude": -32.16783809218905,
-        "longitude": -41.73663486066545
+        "longitude": -120.62857489696057
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -689,7 +353,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -699,7 +363,7 @@
       "name": "Grus",
       "center": {
         "latitude": -47.1706329718894,
-        "longitude": -40.90949765575857
+        "longitude": -119.80143769205364
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -710,7 +374,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -720,7 +384,7 @@
       "name": "Cepheus",
       "center": {
         "latitude": 74.5204779148747,
-        "longitude": -38.85196200633453
+        "longitude": -117.7439020426296
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -731,7 +395,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -741,7 +405,7 @@
       "name": "Lacerta",
       "center": {
         "latitude": 48.0694782743494,
-        "longitude": -37.73663486066545
+        "longitude": -116.62857489696052
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -752,7 +416,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -762,7 +426,7 @@
       "name": "Pegasus",
       "center": {
         "latitude": 22.628662441299102,
-        "longitude": -33.892955151748424
+        "longitude": -112.78489518804349
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -773,7 +437,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -783,7 +447,7 @@
       "name": "Tucana",
       "center": {
         "latitude": -67.76386021625146,
-        "longitude": -18.918153067932735
+        "longitude": -97.81009310422775
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -794,7 +458,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -804,7 +468,7 @@
       "name": "Pisces",
       "center": {
         "latitude": 11.073417405374855,
-        "longitude": -11.89673063434202
+        "longitude": -90.7886706706371
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -815,7 +479,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -825,7 +489,7 @@
       "name": "Sculptor",
       "center": {
         "latitude": -32.456462483106705,
-        "longitude": -11.089444344895696
+        "longitude": -89.98138438119076
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -836,7 +500,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -846,7 +510,7 @@
       "name": "Phoenix",
       "center": {
         "latitude": -47.71669241321577,
-        "longitude": -10.314193907452989
+        "longitude": -89.20613394374806
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -857,7 +521,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -867,7 +531,7 @@
       "name": "Andromeda",
       "center": {
         "latitude": 41.75828441772241,
-        "longitude": -9.111503979641839
+        "longitude": -88.0034440159369
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -878,7 +542,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -888,7 +552,7 @@
       "name": "Cassiopeia",
       "center": {
         "latitude": 64.14431285745282,
-        "longitude": -1.5108195691162223
+        "longitude": -80.40275960541129
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -899,7 +563,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -909,7 +573,7 @@
       "name": "Cetus",
       "center": {
         "latitude": -9.789478847430129,
-        "longitude": 3.0041375185095376
+        "longitude": -75.88780251778553
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -920,7 +584,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -930,7 +594,7 @@
       "name": "Triangulum",
       "center": {
         "latitude": 32.16783809218906,
-        "longitude": 14.263365139334553
+        "longitude": -64.62857489696052
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -941,7 +605,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -951,7 +615,7 @@
       "name": "Hydrus",
       "center": {
         "latitude": -74.76466598158,
-        "longitude": 18.077175244746684
+        "longitude": -60.814764791548384
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -962,7 +626,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -972,7 +636,7 @@
       "name": "Aries",
       "center": {
         "latitude": 20.120160714268305,
-        "longitude": 22.263365139334553
+        "longitude": -56.628574896960515
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -983,7 +647,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -993,7 +657,7 @@
       "name": "Fornax",
       "center": {
         "latitude": -28.291180578908136,
-        "longitude": 26.263365139334553
+        "longitude": -52.628574896960515
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1004,7 +668,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1014,7 +678,7 @@
       "name": "Horologium",
       "center": {
         "latitude": -53.34017471787428,
-        "longitude": 34.52367833138442
+        "longitude": -44.36826170491065
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1025,7 +689,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1035,7 +699,7 @@
       "name": "Perseus",
       "center": {
         "latitude": 44.876363027497334,
-        "longitude": 34.709075360159886
+        "longitude": -44.18286467613518
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1046,7 +710,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1055,8 +719,8 @@
     {
       "name": "Eridanus",
       "center": {
-        "latitude": -25.66392806622016,
-        "longitude": 37.84038500510377
+        "latitude": -25.663928066220155,
+        "longitude": -41.0515550311913
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1067,7 +731,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1077,7 +741,7 @@
       "name": "Reticulum",
       "center": {
         "latitude": -61.38511170986022,
-        "longitude": 40.70350429906347
+        "longitude": -38.1884357372316
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1088,7 +752,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1098,7 +762,7 @@
       "name": "Taurus",
       "center": {
         "latitude": 18.529803655426846,
-        "longitude": 51.199253215169506
+        "longitude": -27.692686821125562
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1109,7 +773,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1119,7 +783,7 @@
       "name": "Caelum",
       "center": {
         "latitude": -36.0,
-        "longitude": 54.26336513933455
+        "longitude": -24.628574896960515
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1130,7 +794,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1140,7 +804,7 @@
       "name": "Dorado",
       "center": {
         "latitude": -61.04691760135666,
-        "longitude": 56.73800667106457
+        "longitude": -22.1539333652305
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1151,7 +815,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1161,7 +825,7 @@
       "name": "Orion",
       "center": {
         "latitude": 4.031470597757756,
-        "longitude": 64.6197091010502
+        "longitude": -14.272230935244863
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1172,7 +836,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1182,7 +846,7 @@
       "name": "Mensa",
       "center": {
         "latitude": -77.73290394155632,
-        "longitude": 66.26336513933455
+        "longitude": -12.628574896960515
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1193,7 +857,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1203,7 +867,7 @@
       "name": "Lepus",
       "center": {
         "latitude": -20.04495350306864,
-        "longitude": 66.26336513933455
+        "longitude": -12.628574896960515
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1214,7 +878,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1223,8 +887,8 @@
     {
       "name": "Pictor",
       "center": {
-        "latitude": -53.98849395497563,
-        "longitude": 67.22198978941628
+        "latitude": -53.98849395497564,
+        "longitude": -11.669950246878784
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1235,7 +899,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1245,7 +909,7 @@
       "name": "Columba",
       "center": {
         "latitude": -36.94906968567858,
-        "longitude": 68.56095787696455
+        "longitude": -10.330982159330517
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1256,7 +920,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1265,8 +929,8 @@
     {
       "name": "Auriga",
       "center": {
-        "latitude": 42.64235318018317,
-        "longitude": 72.3586119877026
+        "latitude": 42.64235318018318,
+        "longitude": -6.533328048592466
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1277,7 +941,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1287,7 +951,7 @@
       "name": "Camelopardalis",
       "center": {
         "latitude": 75.71236718531524,
-        "longitude": 75.21562846717075
+        "longitude": -3.676311569124323
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1298,7 +962,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1308,7 +972,7 @@
       "name": "Canis Major",
       "center": {
         "latitude": -24.05196585783449,
-        "longitude": 82.26336513933455
+        "longitude": 3.371425103039485
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1319,7 +983,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1329,7 +993,7 @@
       "name": "Monoceros",
       "center": {
         "latitude": -2.0269815981411488,
-        "longitude": 86.233955175549
+        "longitude": 7.342015139253931
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1340,7 +1004,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1350,7 +1014,7 @@
       "name": "Gemini",
       "center": {
         "latitude": 25.080087386328724,
-        "longitude": 91.51824994069517
+        "longitude": 12.626309904400102
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1361,7 +1025,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1371,7 +1035,7 @@
       "name": "Puppis",
       "center": {
         "latitude": -35.31142478126854,
-        "longitude": 95.34105576277005
+        "longitude": 16.449115726474986
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1382,7 +1046,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1392,7 +1056,7 @@
       "name": "Volans",
       "center": {
         "latitude": -72.20472995989934,
-        "longitude": 98.26336513933455
+        "longitude": 19.371425103039485
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1403,7 +1067,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1413,7 +1077,7 @@
       "name": "Canis Minor",
       "center": {
         "latitude": 4.009735770097598,
-        "longitude": 98.26336513933455
+        "longitude": 19.371425103039485
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1424,7 +1088,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1434,7 +1098,7 @@
       "name": "Lynx",
       "center": {
         "latitude": 49.37487657030485,
-        "longitude": 104.11347612306093
+        "longitude": 25.221536086765866
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1445,7 +1109,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1455,7 +1119,7 @@
       "name": "Cancer",
       "center": {
         "latitude": 19.630332282382398,
-        "longitude": 112.89198979969223
+        "longitude": 34.000049763397215
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1466,7 +1130,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1476,7 +1140,7 @@
       "name": "Pyxis",
       "center": {
         "latitude": -28.057964295257996,
-        "longitude": 114.26336513933455
+        "longitude": 35.371425103039485
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1487,7 +1151,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1497,7 +1161,7 @@
       "name": "Carina",
       "center": {
         "latitude": -65.88363751591707,
-        "longitude": 115.58467725333554
+        "longitude": 36.692737217040474
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1508,7 +1172,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1518,7 +1182,7 @@
       "name": "Vela",
       "center": {
         "latitude": -49.98900697827747,
-        "longitude": 124.92044806817893
+        "longitude": 46.02850803188386
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1529,7 +1193,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1539,7 +1203,7 @@
       "name": "Antlia",
       "center": {
         "latitude": -36.17752252650312,
-        "longitude": 134.26336513933455
+        "longitude": 55.371425103039485
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1550,7 +1214,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1560,7 +1224,7 @@
       "name": "Hydra",
       "center": {
         "latitude": -18.67134494008078,
-        "longitude": 136.79168112936304
+        "longitude": 57.89974109306792
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1571,7 +1235,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1581,7 +1245,7 @@
       "name": "Sextans",
       "center": {
         "latitude": -4.009735770097598,
-        "longitude": 138.26336513933455
+        "longitude": 59.371425103039485
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1592,7 +1256,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1602,7 +1266,7 @@
       "name": "Leo Minor",
       "center": {
         "latitude": 32.06271191125027,
-        "longitude": 138.4384295888255
+        "longitude": 59.54648955253043
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1613,7 +1277,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1623,7 +1287,7 @@
       "name": "Leo",
       "center": {
         "latitude": 16.300223425409577,
-        "longitude": 140.75822349782032
+        "longitude": 61.866283461525256
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1634,7 +1298,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1644,7 +1308,7 @@
       "name": "Chamaleon",
       "center": {
         "latitude": -81.10309889917112,
-        "longitude": 146.26336513933455
+        "longitude": 67.37142510303948
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1655,7 +1319,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1665,7 +1329,7 @@
       "name": "Ursa Major",
       "center": {
         "latitude": 57.925362948044565,
-        "longitude": 147.39990568484723
+        "longitude": 68.5079656485521
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1676,7 +1340,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1686,7 +1350,7 @@
       "name": "Crater",
       "center": {
         "latitude": -16.03706374099387,
-        "longitude": 154.26336513933455
+        "longitude": 75.37142510303948
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1697,7 +1361,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1707,7 +1371,7 @@
       "name": "Corvus",
       "center": {
         "latitude": -18.70273421795923,
-        "longitude": 168.97301871576326
+        "longitude": 90.08107867946813
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1718,7 +1382,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1728,7 +1392,7 @@
       "name": "Musca",
       "center": {
         "latitude": -72.20472995989934,
-        "longitude": 170.26336513933455
+        "longitude": 91.37142510303948
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1739,7 +1403,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1749,7 +1413,7 @@
       "name": "Crux",
       "center": {
         "latitude": -60.060472230968024,
-        "longitude": 170.26336513933455
+        "longitude": 91.37142510303948
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1760,7 +1424,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1770,7 +1434,7 @@
       "name": "Coma Berenices",
       "center": {
         "latitude": 21.84378969402826,
-        "longitude": 173.2114219126388
+        "longitude": 94.31948187634373
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1781,7 +1445,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1791,7 +1455,7 @@
       "name": "Canes Venatici",
       "center": {
         "latitude": 40.289444735714866,
-        "longitude": 178.54611160867228
+        "longitude": 99.65417157237721
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1802,7 +1466,7 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1812,7 +1476,7 @@
       "name": "Centaurus",
       "center": {
         "latitude": -47.85368582154014,
-        "longitude": 179.32738828329127
+        "longitude": 100.4354482469962
       },
       "radiusMeters": 600000.0,
       "icrs": {
@@ -1823,7 +1487,343 @@
         "visibilityTonight": {
           "visible": true,
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Virgo",
+      "center": {
+        "latitude": -2.2802828800114225,
+        "longitude": 101.12464479465945
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 197.753,
+        "dec_deg": -2.28
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Bo\u00f6tes",
+      "center": {
+        "latitude": 27.946531577471657,
+        "longitude": 122.19505540001194
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 218.824,
+        "dec_deg": 27.947
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Circinus",
+      "center": {
+        "latitude": -58.72184676715823,
+        "longitude": 130.2433672117217
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 226.872,
+        "dec_deg": -58.722
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Libra",
+      "center": {
+        "latitude": -16.156454823145573,
+        "longitude": 131.4680487025521
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 228.097,
+        "dec_deg": -16.156
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Ursa Minor",
+      "center": {
+        "latitude": 76.64394220009358,
+        "longitude": 131.95984052364088
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 228.588,
+        "dec_deg": 76.644
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Lupus",
+      "center": {
+        "latitude": -41.40789391391216,
+        "longitude": 134.78689297555195
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 231.415,
+        "dec_deg": -41.408
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Corona Borealis",
+      "center": {
+        "latitude": 32.06283223102342,
+        "longitude": 139.37142510303943
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 236.0,
+        "dec_deg": 32.063
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Triangulum Australe",
+      "center": {
+        "latitude": -64.14664707868641,
+        "longitude": 143.37142510303943
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 240.0,
+        "dec_deg": -64.147
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Apus",
+      "center": {
+        "latitude": -76.5841796062668,
+        "longitude": 144.71623095344512
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 241.345,
+        "dec_deg": -76.584
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Norma",
+      "center": {
+        "latitude": -52.06777445816242,
+        "longitude": 147.37142510303943
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 244.0,
+        "dec_deg": -52.068
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Serpens",
+      "center": {
+        "latitude": 6.2958310000092785,
+        "longitude": 151.3771903088633
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 248.006,
+        "dec_deg": 6.296
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Draco",
+      "center": {
+        "latitude": 70.8528544101679,
+        "longitude": 154.59252580233533
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 251.221,
+        "dec_deg": 70.853
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Scorpius",
+      "center": {
+        "latitude": -34.575618350214,
+        "longitude": 156.83705383544617
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 253.466,
+        "dec_deg": -34.576
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Ophiucus",
+      "center": {
+        "latitude": -6.461998583015874,
+        "longitude": 162.07497213440502
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 258.704,
+        "dec_deg": -6.462
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Hercules",
+      "center": {
+        "latitude": 31.565603286497872,
+        "longitude": 163.21630610325957
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 259.845,
+        "dec_deg": 31.566
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
+          "zenith_sep_deg": 0.0,
+          "hours_local": []
+        }
+      }
+    },
+    {
+      "name": "Ara",
+      "center": {
+        "latitude": -55.16142525156105,
+        "longitude": 166.60042159317413
+      },
+      "radiusMeters": 600000.0,
+      "icrs": {
+        "ra_deg": 263.229,
+        "dec_deg": -55.161
+      },
+      "meta": {
+        "visibilityTonight": {
+          "visible": true,
+          "max_alt_deg": 90.0,
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0,
           "hours_local": []
         }
@@ -1853,7 +1853,7 @@
       "kind": "triangle",
       "center": {
         "latitude": 31.684659444016116,
-        "longitude": -82.2377157588474
+        "longitude": -161.12965579514253
       },
       "icrs": {
         "ra_deg": 295.499,
@@ -1864,7 +1864,7 @@
           "visible": true,
           "hours_local": [],
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0
         }
       }
@@ -1875,7 +1875,7 @@
       "kind": "line",
       "center": {
         "latitude": 40.08011866063746,
-        "longitude": -75.35121619961484
+        "longitude": -154.2431562359099
       },
       "icrs": {
         "ra_deg": 302.385,
@@ -1886,7 +1886,7 @@
           "visible": true,
           "hours_local": [],
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0
         }
       }
@@ -1897,7 +1897,7 @@
       "kind": "cluster",
       "center": {
         "latitude": 24.101755341015124,
-        "longitude": 39.12045034552716
+        "longitude": -39.77148969076791
       },
       "icrs": {
         "ra_deg": 56.857,
@@ -1908,7 +1908,7 @@
           "visible": true,
           "hours_local": [],
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0
         }
       }
@@ -1919,7 +1919,7 @@
       "kind": "line",
       "center": {
         "latitude": -1.148008053153754,
-        "longitude": 66.3447580517327
+        "longitude": -12.547181984562371
       },
       "icrs": {
         "ra_deg": 84.081,
@@ -1930,7 +1930,7 @@
           "visible": true,
           "hours_local": [],
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0
         }
       }
@@ -1941,7 +1941,7 @@
       "kind": "line",
       "center": {
         "latitude": 56.51222598221586,
-        "longitude": 168.26267306472687
+        "longitude": 89.3707330284318
       },
       "icrs": {
         "ra_deg": 185.999,
@@ -1952,7 +1952,7 @@
           "visible": true,
           "hours_local": [],
           "max_alt_deg": 90.0,
-          "max_alt_time_utc": "2026-12-01T20:28:07.040916Z",
+          "max_alt_time_utc": "2026-12-03T01:38:53.500923Z",
           "zenith_sep_deg": 0.0
         }
       }
